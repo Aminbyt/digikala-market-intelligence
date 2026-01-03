@@ -1,0 +1,7 @@
+# Ignore data files
+data/
+*.csv
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints
+__pycache__/
